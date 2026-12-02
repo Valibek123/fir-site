@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Privacy Policy — FiR</title>
+  <meta name="description" content="What data the FiR app keeps, what it sends and why.">
+  <link rel="alternate" hreflang="en" href="../privacy/">
+  <link rel="alternate" hreflang="ru" href="../ru/privacy/">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="bar">
+        <a class="brand" href="../"><img class="brand-mark" src="../assets/icon.svg" alt="" width="28" height="28">FiR</a>
+        <nav class="lang" aria-label="Language">
+          <a href="../privacy/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+          <a href="../ru/privacy/" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+        </nav>
+      </div>
+      <nav class="pages" aria-label="Pages">
+        <a href="../">About</a>
+        <a href="../privacy/" aria-current="page">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap doc">
+    <p class="label">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: [EFFECTIVE_DATE]</p>
+    <p>This policy explains, in plain words, what the FiR app (“FiR”, “we”) does with your data. FiR is made by [DEVELOPER_NAME], an independent developer based in [COUNTRY]. Short version: your skills and journal stay on your phone; nothing is sent to the AI mentor without your permission; we have no ads, no tracking and we never sell data.</p>
+
+    <h2 id="device">1. Data stored on your phone</h2>
+    <p>FiR works without an account. Everything you enter is stored only inside the app on your phone:</p>
+    <ul>
+      <li>your skills, goals and practice plans;</li>
+      <li>your practice journal (sessions, time, notes) and timer;</li>
+      <li>tasks, your daily goal and the name you enter in your profile;</li>
+      <li>your conversation with the AI mentor;</li>
+      <li>settings such as theme, language and reminders.</li>
+    </ul>
+    <p>We don't have a copy of this data and cannot see it.</p>
+
+    <h2 id="export">2. Export, import and deleting your data</h2>
+    <ul>
+      <li><strong>Export.</strong> In Settings you can save a backup file of your data and keep it wherever you like (for example, to move to a new phone). The file contains your skills, journal, tasks and profile. Keep it private.</li>
+      <li><strong>Import.</strong> You can load a backup file back into FiR on any phone.</li>
+      <li><strong>Delete.</strong> In Settings, “Delete all data” erases your skills, journal, tasks and profile from the phone. A few technical settings (such as your choice about the AI mentor and statistics) remain until you delete the app. Deleting the app removes everything FiR stored on the phone.</li>
+    </ul>
+
+    <h2 id="ai">3. AI mentor</h2>
+    <p>The AI mentor answers your questions and, in FiR Pro, can create a practice plan. It is powered by Claude, an AI model made by Anthropic. Before anything is sent for the first time, FiR asks for your permission. Without it, nothing leaves your phone. You can turn sending off at any time in Settings → AI mentor.</p>
+    <h3>What is sent</h3>
+    <ul>
+      <li>the text of your message and the most recent messages of the current conversation (up to 10);</li>
+      <li>a short summary of your practice: names of your active skills, hours practiced, goals, your streak, minutes practiced today and your daily goal;</li>
+      <li>when you ask for an AI plan: the skill, your goal and the session length;</li>
+      <li>a random installation code created by the app. It is not linked to your name, Apple ID or device and is used only to count daily AI limits.</li>
+    </ul>
+    <p>Your profile name is <strong>not</strong> sent.</p>
+    <h3>Where it goes</h3>
+    <p>The request goes over an encrypted connection (HTTPS) to our own small server running on Cloudflare. The server forwards your message and the summary to Anthropic (Claude) to generate the reply and sends the reply back to your phone. Anthropic handles this data under its own terms and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
+    <h3>What our server keeps</h3>
+    <ul>
+      <li><strong>Limit counters.</strong> To keep the service fair and affordable, the server counts requests per installation code and per day. Counters are kept for 3 days. Your IP address is used to limit the number of requests from one network.</li>
+      <li><strong>Technical logs</strong> contain only the type of request, result code, AI model, size of the answer and time — never the text of your messages or the names of your skills.</li>
+      <li><strong>Reports.</strong> If you report an AI answer, the server keeps the text of that answer, the reason you chose and the date for 30 days so we can review it. Your installation code is not stored with a report.</li>
+    </ul>
+    <p>The texts of your messages are not stored on our server.</p>
+
+    <h2 id="stats">4. Anonymous statistics</h2>
+    <p>To understand whether FiR helps people, the app sends simple events, such as “app opened”, “first session saved” or “Pro offer shown”, with the date. Requests contain no name, no texts, and no device or installation identifiers. Our server stores only totals in the form “day + event + country” (for example, “2 December, first session, 14 times, Korea”). The country is determined from the connection; the IP address itself is not stored. Totals are kept for 400 days.</p>
+    <p>Statistics are on by default. You can turn them off at any time in Settings → Data → Anonymous statistics; after that nothing more is sent.</p>
+
+    <h2 id="purchases">5. Purchases and FiR Pro</h2>
+    <p>FiR Pro is sold by Apple through the App Store. Apple processes your payment; we never receive your card details, name or Apple ID. To check whether your subscription is active, FiR uses RevenueCat, a subscription service. RevenueCat receives an anonymous purchaser identifier and information about your purchases (such as the product, dates and subscription status). See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+    <h2 id="notifications">6. Notifications</h2>
+    <p>Practice reminders and timer notifications are local: they are scheduled on your phone and do not go through our server. You can turn them off in the app or in iPhone settings.</p>
+
+    <h2 id="no-ads">7. No ads, no tracking, no selling</h2>
+    <p>FiR has no advertising and no third-party trackers, and does not use the advertising identifier. We do not sell, rent or share your data for advertising.</p>
+
+    <h2 id="children">8. Children</h2>
+    <p>FiR is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us information, contact us and we will delete it.</p>
+
+    <h2 id="security">9. Security and where data is processed</h2>
+    <p>Data on your phone is kept inside the app's protected storage. All connections to our server use HTTPS. Our server provider (Cloudflare) and Anthropic may process requests in other countries, including the United States.</p>
+
+    <h2 id="rights">10. Your choices and rights</h2>
+    <ul>
+      <li>You can see, export and delete your data on your phone at any time.</li>
+      <li>You can refuse or withdraw permission for the AI mentor and turn off statistics.</li>
+      <li>Data on our server is not linked to you, so in most cases we cannot find it by your name or email. If you have a question or request about your data, write to us.</li>
+    </ul>
+
+    <h2 id="changes">11. Changes to this policy</h2>
+    <p>If FiR starts handling data differently, we will update this page and change the effective date above. For important changes we will also tell you in the app.</p>
+
+    <h2 id="contact">12. Contact</h2>
+    <p>[DEVELOPER_NAME], [COUNTRY]. Email: <a href="mailto:support@[DOMAIN]">support@[DOMAIN]</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Site links">
+        <a href="../">About</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+      </nav>
+      <p>© 2026 [DEVELOPER_NAME] · <a href="mailto:support@[DOMAIN]">support@[DOMAIN]</a></p>
+    </div>
+  </footer>
+</body>
+</html>
