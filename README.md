@@ -29,7 +29,7 @@
 |---|---|
 | Почта поддержки | fir.app.support@gmail.com |
 | Имя разработчика | Yuldashev Valibek |
-| Страна | South Korea / Южная Корея |
+| Страна | Uzbekistan / Узбекистан |
 | Дата вступления в силу | 10 December 2026 / 10.12.2026 |
 
 Осталось заменить позже: кнопку «Coming soon to the App Store» / «Скоро в App Store» (`href="#"` в `index.html` и `ru/index.html`) — когда приложение выйдет, поставить ссылку на страницу в App Store и официальный значок Apple «Download on the App Store» (с сайта Apple Marketing Tools).
