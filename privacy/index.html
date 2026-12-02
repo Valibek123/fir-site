@@ -55,27 +55,30 @@
     </ul>
 
     <h2 id="ai">3. AI mentor</h2>
-    <p>The AI mentor answers your questions and, in FiR Pro, can create a practice plan. It is powered by Claude, an AI model made by Anthropic. Before anything is sent for the first time, FiR asks for your permission. Without it, nothing leaves your phone. You can turn sending off at any time in Settings → AI mentor.</p>
+    <p>The AI mentor answers your questions and can create a practice plan (one trial plan is free; more plans come with FiR Pro). In FiR Pro, if you have missed a day, it can also make a “Plan for today from your mentor”. It is powered by Claude, an AI model made by Anthropic. Before anything is sent for the first time, FiR asks for your permission. Without it, nothing leaves your phone. You can turn sending off at any time in Settings → AI mentor.</p>
     <h3>What is sent</h3>
     <ul>
       <li>the text of your message and the most recent messages of the current conversation (up to 10);</li>
       <li>a short summary of your practice: names of your active skills, hours practiced, goals, your streak, minutes practiced today and your daily goal;</li>
       <li>when you ask for an AI plan: the skill, your goal and the session length;</li>
-      <li>a random installation code created by the app. It is not linked to your name, Apple ID or device and is used only to count daily AI limits.</li>
+      <li>when you ask for a “Plan for today from your mentor” (FiR Pro): the skill name, hours practiced, the number of your next session in the plan, the names of its sub-skills (up to 5), how many days you missed and the time you chose (15, 30 or 60 minutes). Your goal, journal and tasks are not sent;</li>
+      <li>with every request: a random installation code created by the app, the app language and whether you have FiR Pro. The code is not linked to your name, Apple ID or device and is used only for AI limits and the monthly AI cost count.</li>
     </ul>
     <p>Your profile name is <strong>not</strong> sent.</p>
     <h3>Where it goes</h3>
     <p>The request goes over an encrypted connection (HTTPS) to our own small server running on Cloudflare. The server forwards your message and the summary to Anthropic (Claude) to generate the reply and sends the reply back to your phone. Anthropic handles this data under its own terms and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
     <h3>What our server keeps</h3>
     <ul>
-      <li><strong>Limit counters.</strong> To keep the service fair and affordable, the server counts requests per installation code and per day. Counters are kept for 3 days. Your IP address is used to limit the number of requests from one network.</li>
-      <li><strong>Technical logs</strong> contain only the type of request, result code, AI model, size of the answer and time — never the text of your messages or the names of your skills.</li>
+      <li><strong>Limit counters.</strong> To keep the service fair and affordable, the server counts requests per installation code. Counters contain only the code and numbers, no texts. They are kept: daily counters — 3 days; monthly counters (AI plans in FiR Pro, AI cost) — 40 days; the mark that the free AI plan has been used — 400 days; the mark that an installation code is new (seen for the first time) — 60 days.</li>
+      <li><strong>AI cost.</strong> After each AI reply the server calculates what the request cost (from the amount of text processed, counted in tokens) and adds it to a monthly total for the installation code. Only the amount is stored, not the texts. If the total reaches the monthly limit, the AI mentor pauses until the 1st of the next month.</li>
+      <li><strong>IP address.</strong> It is used to limit the number of requests and new installations from one network. The address itself is not stored: the server keeps only a one-way hash of it (SHA-256 mixed with the current date, so the same address gives a different hash every day), for no longer than 2 days.</li>
+      <li><strong>Technical logs</strong> contain only the type of request, result code, AI model, number of tokens, cost of the request and duration — never the text of your messages, the names of your skills or your installation code.</li>
       <li><strong>Reports.</strong> If you report an AI answer, the server keeps the text of that answer, the reason you chose and the date for 30 days so we can review it. Your installation code is not stored with a report.</li>
     </ul>
     <p>The texts of your messages are not stored on our server.</p>
 
     <h2 id="stats">4. Anonymous statistics</h2>
-    <p>To understand whether FiR helps people, the app sends simple events, such as “app opened”, “first session saved” or “Pro offer shown”, with the date. Requests contain no name, no texts, and no device or installation identifiers. Our server stores only totals in the form “day + event + country” (for example, “2 December, first session, 14 times, Korea”). The country is determined from the connection; the IP address itself is not stored. Totals are kept for 400 days.</p>
+    <p>To understand whether FiR helps people, the app sends simple events, such as “app opened”, “first session saved” or “Pro offer shown”, with the date. Requests contain no name, no texts, and no device or installation identifiers. Our server stores only totals in the form “day + event + country” (for example, “2 December, first session, 14 times, Korea”). The country is determined from the connection; the IP address itself is not stored (only a daily one-way hash for up to 2 days, to limit requests — see section 3). Totals are kept for 400 days.</p>
     <p>Statistics are on by default. You can turn them off at any time in Settings → Data → Anonymous statistics; after that nothing more is sent.</p>
 
     <h2 id="purchases">5. Purchases and FiR Pro</h2>
